@@ -15,7 +15,7 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-x64-msvc@16.4.2'
   - next@16.4.2
 overrides:
-  glob@<13.0.3: '13.0.3'
+  glob@<15.0.3: '15.0.3'
   postcss@<8.5.14: '8.5.14'
 packages:
   - .
